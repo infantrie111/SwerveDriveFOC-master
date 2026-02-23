@@ -1,0 +1,11 @@
+../Core/Src/FOC.c:12:6:FOC_init	40	static
+../Core/Src/FOC.c:66:6:FOC_UpdateCurrent	32	static
+../Core/Src/FOC.c:94:6:FOC_ClarkeTransform	16	static
+../Core/Src/FOC.c:99:6:FOC_ParkTransform	32	static
+../Core/Src/FOC.c:104:6:FOC_PIDControl	16	static
+../Core/Src/FOC.c:109:6:FOC_InvParkTransform	24	static
+../Core/Src/FOC.c:114:6:FOC_InvClarkeTransform	24	static
+../Core/Src/FOC.c:120:6:FOC_SVPWM	40	static
+../Core/Src/FOC.c:142:6:FOC_Current_Control	40	static
+../Core/Src/FOC.c:156:6:DLPF_Init	16	static
+../Core/Src/FOC.c:161:7:DLPF_Get_Result	24	static

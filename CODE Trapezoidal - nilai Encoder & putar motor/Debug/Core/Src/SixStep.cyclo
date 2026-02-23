@@ -1,0 +1,8 @@
+../Core/Src/SixStep.c:13:6:SixStep_Init	1
+../Core/Src/SixStep.c:35:6:SixStep_UpdateAngle	3
+../Core/Src/SixStep.c:63:6:SixStep_CalculateSector	11
+../Core/Src/SixStep.c:84:6:SixStep_SetDutyCycle	3
+../Core/Src/SixStep.c:99:6:SixStep_SetDirection	2
+../Core/Src/SixStep.c:122:6:SixStep_Commutate	10
+../Core/Src/SixStep.c:193:6:SixStep_Update	1
+../Core/Src/SixStep.c:210:6:SixStep_Stop	1

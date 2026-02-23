@@ -1,0 +1,6 @@
+../Core/Src/AS5600.c:11:19:AS5600_ReadAngle	32	static
+../Core/Src/AS5600.c:29:19:AS5600_ReadRawAngle	40	static
+../Core/Src/AS5600.c:43:19:AS5600_DMA_ReadRawAngle	32	static
+../Core/Src/AS5600.c:51:7:AS5600_DMA_Callback_ReadRawAngle	24	static
+../Core/Src/AS5600.c:56:19:AS5600_ConditionCheck	24	static
+../Core/Src/AS5600.c:73:19:AS5600_Test	24	static
